@@ -1,4 +1,4 @@
-const CACHE_NAME = "nanshun-temple-v3";
+const CACHE_NAME = "nanshun-temple-v4";
 const ASSETS = [
   "./",
   "./index.html",
